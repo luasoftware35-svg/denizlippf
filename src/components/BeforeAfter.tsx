@@ -33,7 +33,7 @@ export function BeforeAfter() {
         </Reveal>
         <Reveal delay={0.08} from="clip">
           <figure className="relative mt-10">
-            <div className="relative aspect-[2/1] overflow-hidden bg-bg-3">
+            <div className="relative aspect-[4/3] overflow-hidden bg-bg-3 sm:aspect-[2/1]">
               <Image
                 src={after.src}
                 alt={after.alt}

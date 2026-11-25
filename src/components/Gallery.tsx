@@ -58,14 +58,27 @@ export function Gallery() {
         </Reveal>
         <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-14 sm:gap-4 lg:grid-cols-3">
           {shots.map((shot, i) => (
-            <Reveal key={shot.src} delay={i * 0.07} from="clip">
+            <Reveal
+              key={shot.src}
+              delay={i * 0.07}
+              from="clip"
+              className={i === 0 ? "col-span-2 lg:col-span-1" : undefined}
+            >
               <button
                 type="button"
                 className="block w-full cursor-zoom-in text-left"
                 aria-label={`${shot.alt}. Büyüt`}
                 onClick={() => setIndex(i)}
               >
-                <Shot src={shot.src} alt={shot.alt} sizes="(max-width: 1024px) 50vw, 33vw" />
+                <Shot
+                  src={shot.src}
+                  alt={shot.alt}
+                  sizes={
+                    i === 0
+                      ? "(max-width: 1024px) 100vw, 33vw"
+                      : "(max-width: 1024px) 50vw, 33vw"
+                  }
+                />
               </button>
             </Reveal>
           ))}

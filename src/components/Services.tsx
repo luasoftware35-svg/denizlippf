@@ -78,7 +78,7 @@ export function Services() {
           </div>
         </Reveal>
 
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:mt-14 sm:gap-8 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-1 gap-8 sm:mt-14 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
           {shown.map((c, i) => (
             <Reveal key={`${tab}-${c.title}`} delay={i * 0.06} from="scale">
               <Link href={c.href} className="group block">

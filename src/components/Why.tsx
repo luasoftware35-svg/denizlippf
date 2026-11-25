@@ -8,7 +8,7 @@ export function Why() {
       <div className="mx-auto max-w-[1200px] px-5 sm:px-6 lg:px-10">
         <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-16">
           <Reveal from="clip">
-            <div className="grid grid-cols-2 gap-3 lg:block">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:block">
               <ZoomPhoto
                 src="/images/frame-inside.jpg"
                 alt="Inside PDR-PPF atölyesi, Merkezefendi Denizli"

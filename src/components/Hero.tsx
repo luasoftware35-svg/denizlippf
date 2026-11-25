@@ -25,7 +25,7 @@ export function Hero() {
       </div>
 
       <div className="relative mx-auto grid w-full max-w-[1400px] flex-none lg:min-h-[100svh] lg:grid-cols-[1.16fr_0.84fr]">
-        <div className="flex shrink-0 flex-col items-center justify-center px-5 pb-5 pt-20 text-center sm:px-6 sm:pb-8 sm:pt-24 lg:px-16 lg:pb-10 lg:pt-8">
+        <div className="flex shrink-0 flex-col items-center justify-center px-5 pb-3 pt-16 text-center sm:px-6 sm:pb-8 sm:pt-24 lg:px-16 lg:pb-10 lg:pt-8">
           <h1>
             <span className="hero-word block text-[clamp(2.15rem,10.5vw,4.25rem)] font-semibold leading-[1.08] tracking-[0.12em] text-paper sm:tracking-[0.18em]">
               INSIDE
@@ -36,7 +36,7 @@ export function Hero() {
             <span className="hero-rule" aria-hidden />
           </h1>
           <p
-            className="hero-in mt-5 max-w-md text-[14px] leading-7 text-muted sm:mt-6"
+            className="hero-in mt-3 max-w-md text-[14px] leading-6 text-muted sm:mt-6 sm:leading-7"
             style={{ animationDelay: "0.34s" }}
           >
             2017’den beri Denizli’de boyasız göçük düzeltme ve Propel 190 mikron
@@ -45,14 +45,14 @@ export function Hero() {
           <Link
             href="/hizmetler"
             scroll={false}
-            className="ghost-btn hero-in mt-8 sm:mt-9"
+            className="ghost-btn hero-in mt-5 sm:mt-9"
             style={{ animationDelay: "0.48s" }}
           >
             Şimdi Keşfet
             <span aria-hidden>→</span>
           </Link>
           <p
-            className="hero-in mt-5 text-[13px] tracking-wide text-muted sm:mt-6"
+            className="hero-in mt-4 text-[13px] tracking-wide text-muted sm:mt-6"
             style={{ animationDelay: "0.62s" }}
           >
             <Link href="/denizli-gocuk" className="hover:text-paper">
@@ -75,7 +75,7 @@ export function Hero() {
           <Link
             href="/hakkimizda"
             scroll={false}
-            className="scroll-cue hero-in mt-8 flex lg:hidden"
+            className="scroll-cue hero-in mt-4 flex lg:hidden"
             style={{ animationDelay: "1.05s" }}
           >
             Kaydır
@@ -98,14 +98,14 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="hero-bleed relative min-h-[240px] w-full flex-1 overflow-hidden lg:hidden">
+      <div className="hero-bleed relative aspect-[4/5] w-full shrink-0 overflow-hidden lg:hidden">
         <Image
           src="/images/frame-inside-hero.jpg"
           alt="Inside PDR-PPF atölyesi, Merkezefendi Denizli"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_32%]"
+          className="object-cover object-[center_46%]"
         />
       </div>
 
