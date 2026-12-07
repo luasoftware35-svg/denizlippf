@@ -68,7 +68,6 @@ const page = `<!doctype html>
       font-size: 14px;
       letter-spacing: 0.02em;
     }
-    .phone { color: #1c1c1c; border: 1px solid #e6e6e6; }
     .wa { color: #fff; background: #1c1c1c; }
   </style>
 </head>
@@ -77,9 +76,8 @@ const page = `<!doctype html>
     <p class="mark">INSIDE</p>
     <div class="bar" aria-hidden="true"></div>
     <h1>Sayfa şu an bakımda</h1>
-    <p>Kısa süre içinde yeniden açılacak. Randevu için arayabilir veya WhatsApp’tan yazabilirsiniz.</p>
+    <p>Kısa süre içinde yeniden açılacak. Randevu için WhatsApp’tan yazabilirsiniz.</p>
     <div class="actions">
-      <a class="phone" href="tel:+905362700795">0 536 270 07 95</a>
       <a class="wa" href="https://wa.me/905362700795">WhatsApp</a>
     </div>
   </main>
