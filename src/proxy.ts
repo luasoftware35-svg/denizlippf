@@ -54,21 +54,6 @@ const page = `<!doctype html>
       letter-spacing: -0.03em;
     }
     p { margin: 14px 0 0; color: #888; font-size: 15px; line-height: 1.7; }
-    .actions {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 28px;
-    }
-    a {
-      display: block;
-      min-height: 44px;
-      padding: 12px 16px;
-      text-decoration: none;
-      font-size: 14px;
-      letter-spacing: 0.02em;
-    }
-    .wa { color: #fff; background: #1c1c1c; }
   </style>
 </head>
 <body>
@@ -76,10 +61,7 @@ const page = `<!doctype html>
     <p class="mark">INSIDE</p>
     <div class="bar" aria-hidden="true"></div>
     <h1>Sayfa şu an bakımda</h1>
-    <p>Kısa süre içinde yeniden açılacak. Randevu için WhatsApp’tan yazabilirsiniz.</p>
-    <div class="actions">
-      <a class="wa" href="https://wa.me/905362700795">WhatsApp</a>
-    </div>
+    <p>Kısa süre içinde yeniden açılacak.</p>
   </main>
 </body>
 </html>`;
