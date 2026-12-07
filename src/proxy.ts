@@ -12,7 +12,7 @@ const page = `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Bakımda</title>
+  <title>denizlippf.com satılık</title>
   <link rel="icon" href="data:,">
   <style>
     :root { color-scheme: light; }
@@ -28,10 +28,17 @@ const page = `<!doctype html>
       text-align: center;
       padding: 32px 20px;
     }
-    main { width: min(420px, 100%); }
-    h1 {
+    main { width: min(520px, 100%); }
+    .kicker {
       margin: 0;
-      font-size: 28px;
+      color: #888;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+    }
+    h1 {
+      margin: 16px 0 0;
+      font-size: clamp(28px, 6vw, 40px);
       font-weight: 500;
       letter-spacing: -0.03em;
     }
@@ -40,8 +47,9 @@ const page = `<!doctype html>
 </head>
 <body>
   <main>
-    <h1>Sayfa şu an bakımda</h1>
-    <p>Kısa süre içinde yeniden açılacak.</p>
+    <p class="kicker">SATILIK</p>
+    <h1>denizlippf.com</h1>
+    <p>Bu alan adı satılıktır.</p>
   </main>
 </body>
 </html>`;
@@ -65,11 +73,10 @@ export function proxy(request: NextRequest) {
   }
 
   return new NextResponse(page, {
-    status: 503,
+    status: 200,
     headers: {
       "content-type": "text/html; charset=utf-8",
       "cache-control": "no-store",
-      "retry-after": "86400",
     },
   });
 }
