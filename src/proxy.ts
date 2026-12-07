@@ -2,15 +2,9 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { maintenance } from "@/lib/maintenance";
 
-const PASS = [
-  "/_next",
-  "/images",
-  "/favicon.ico",
-  "/favicon.svg",
-  "/robots.txt",
-  "/sitemap.xml",
-  "/google4480a1aeaca1801d.html",
-];
+const PASS = ["/robots.txt", "/sitemap.xml", "/google4480a1aeaca1801d.html"];
+
+const blankIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"></svg>`;
 
 const page = `<!doctype html>
 <html lang="tr">
@@ -18,8 +12,8 @@ const page = `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Bakımda | Inside</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Bakımda</title>
+  <link rel="icon" href="data:,">
   <style>
     :root { color-scheme: light; }
     * { box-sizing: border-box; }
@@ -35,20 +29,8 @@ const page = `<!doctype html>
       padding: 32px 20px;
     }
     main { width: min(420px, 100%); }
-    .mark {
-      margin: 0;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.42em;
-    }
-    .bar {
-      width: 36px;
-      height: 1px;
-      margin: 18px auto 0;
-      background: #a89376;
-    }
     h1 {
-      margin: 22px 0 0;
+      margin: 0;
       font-size: 28px;
       font-weight: 500;
       letter-spacing: -0.03em;
@@ -58,8 +40,6 @@ const page = `<!doctype html>
 </head>
 <body>
   <main>
-    <p class="mark">INSIDE</p>
-    <div class="bar" aria-hidden="true"></div>
     <h1>Sayfa şu an bakımda</h1>
     <p>Kısa süre içinde yeniden açılacak.</p>
   </main>
@@ -72,6 +52,16 @@ export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   if (PASS.some((path) => pathname === path || pathname.startsWith(`${path}/`))) {
     return NextResponse.next();
+  }
+
+  if (/\/favicon|\/apple-touch-icon|\/images\//.test(pathname)) {
+    return new NextResponse(blankIcon, {
+      status: 200,
+      headers: {
+        "content-type": "image/svg+xml",
+        "cache-control": "no-store",
+      },
+    });
   }
 
   return new NextResponse(page, {
